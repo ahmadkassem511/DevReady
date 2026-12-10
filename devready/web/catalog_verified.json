@@ -3,13 +3,13 @@
     "fastapi": {
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 28
+        "checked_at": "2026-12-10",
+        "seconds": 34
       },
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 9
+        "checked_at": "2026-12-10",
+        "seconds": 12
       },
       "macos": {
         "ok": true,
@@ -20,13 +20,13 @@
     "open-webui": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 102
+        "checked_at": "2026-12-10",
+        "seconds": 76
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 351
+        "checked_at": "2026-12-10",
+        "seconds": 520
       },
       "macos": {
         "ok": true,
@@ -37,13 +37,13 @@
     "gradio-demo": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 125
+        "checked_at": "2026-12-10",
+        "seconds": 165
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 3613
+        "checked_at": "2026-12-10",
+        "seconds": 3672
       },
       "macos": {
         "ok": true,
@@ -54,13 +54,13 @@
     "excalidraw": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 111
+        "checked_at": "2026-12-10",
+        "seconds": 156
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 153
+        "checked_at": "2026-12-10",
+        "seconds": 341
       },
       "macos": {
         "ok": true,
@@ -71,13 +71,13 @@
     "streamlit": {
       "linux": {
         "ok": false,
-        "checked_at": "2026-12-09",
-        "seconds": 89
+        "checked_at": "2026-12-10",
+        "seconds": 348
       },
       "windows": {
         "ok": false,
-        "checked_at": "2026-12-09",
-        "seconds": 16
+        "checked_at": "2026-12-10",
+        "seconds": 23
       },
       "macos": {
         "ok": false,
@@ -88,13 +88,13 @@
     "whisper": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 87
+        "checked_at": "2026-12-10",
+        "seconds": 119
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-09",
-        "seconds": 77
+        "checked_at": "2026-12-10",
+        "seconds": 97
       },
       "macos": {
         "ok": true,
