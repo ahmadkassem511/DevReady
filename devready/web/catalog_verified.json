@@ -3,103 +3,103 @@
     "fastapi": {
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 27
+        "checked_at": "2026-12-16",
+        "seconds": 30
       },
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-15",
+        "checked_at": "2026-12-16",
         "seconds": 10
       },
       "macos": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 18
+        "checked_at": "2026-12-16",
+        "seconds": 23
       }
     },
     "open-webui": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 111
+        "checked_at": "2026-12-16",
+        "seconds": 108
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 288
+        "checked_at": "2026-12-16",
+        "seconds": 308
       },
       "macos": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 228
+        "checked_at": "2026-12-16",
+        "seconds": 221
       }
     },
     "gradio-demo": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 181
+        "checked_at": "2026-12-16",
+        "seconds": 166
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 2670
+        "checked_at": "2026-12-16",
+        "seconds": 3726
       },
       "macos": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 203
+        "checked_at": "2026-12-16",
+        "seconds": 194
       }
     },
     "excalidraw": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 153
+        "checked_at": "2026-12-16",
+        "seconds": 138
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 131
+        "checked_at": "2026-12-16",
+        "seconds": 172
       },
       "macos": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 72
+        "checked_at": "2026-12-16",
+        "seconds": 70
       }
     },
     "streamlit": {
       "linux": {
         "ok": false,
-        "checked_at": "2026-12-15",
-        "seconds": 130
+        "checked_at": "2026-12-16",
+        "seconds": 116
       },
       "windows": {
         "ok": false,
-        "checked_at": "2026-12-15",
-        "seconds": 14
+        "checked_at": "2026-12-16",
+        "seconds": 18
       },
       "macos": {
         "ok": false,
-        "checked_at": "2026-12-15",
-        "seconds": 186
+        "checked_at": "2026-12-16",
+        "seconds": 179
       }
     },
     "whisper": {
       "linux": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 119
+        "checked_at": "2026-12-16",
+        "seconds": 109
       },
       "windows": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 64
+        "checked_at": "2026-12-16",
+        "seconds": 82
       },
       "macos": {
         "ok": true,
-        "checked_at": "2026-12-15",
-        "seconds": 50
+        "checked_at": "2026-12-16",
+        "seconds": 55
       }
     }
   }
